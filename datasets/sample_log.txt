@@ -1,0 +1,9 @@
+User login failed 18 times
+
+PowerShell.exe launched
+
+Encoded command detected
+
+Connection to IP 185.220.101.5
+
+Privilege escalation attempt detected
